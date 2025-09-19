@@ -1,0 +1,29 @@
+Welcome to the FUTURE_UIUX_02 wiki!
+
+🔍 About the Task
+Design the UI for a mobile app focused on mental or physical wellness. Choose between a habit tracker, journal, workout planner, or guided meditation tool. Think Calm, Headspace, or Strava-level simplicity and empathy-driven experience design — exactly the kind of projects growing wellness startups need.
+
+*✅ What You’ll Do*
+
+Sketch out flows to navigate between home, dashboard/tracker, and activity detail screens
+Design for mobile-first interface and accessibility
+Use calm color palettes, clear micro-interactions, and minimalist layouts
+Include at least three distinct screens: home, tracker/dashboard, and activity detail
+*🎯 Skills You’ll Gain*
+
+Empathy-centered UX design for wellness app users
+Mobile-first layout and accessibility best practices
+Designing clean and calming UI components
+Incorporating wellness-informed UI patterns (e.g. mood icons, progress rings)
+*🛠️ Tools You’ll Use*
+
+Figma – Primary tool for UI design, wireframing, and prototyping
+Unsplash or Freepik – High-quality wellness/fitness images & illustrations
+Google Fonts—Free, web-safe fonts for clean and accessible typography
+IconScout or Font Awesome– Icon libraries to add visual polish to your UI
+
+
+*My Work*
+
+https://github.com/user-attachments/assets/09040aab-d91e-4c78-97da-9647c4a63ebe
+
